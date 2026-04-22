@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def active_sensing_decision(uncertainty, sensing_cost):
     # Active Sensing: Should I look at the sensor?
     # If uncertainty > cost, then 'Look'
